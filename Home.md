@@ -6,6 +6,7 @@
 - Pet selection is done through a very simple GUI
 
 # Requirements
+Private requirements are for boost types. They can easily be modified/deleted completely
 - MineRewards (private)
 - PlayerLevels (private)
 - PrisonEnchants (private)
