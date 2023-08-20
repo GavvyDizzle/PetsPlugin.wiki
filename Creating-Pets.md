@@ -1,14 +1,14 @@
 # Introduction
 The [example pet](https://github.com/GavvyDizzle/PetsPlugin/blob/master/default_configs/example_pet.yml) should contain all of the reference information needed to create a new pet  
 * Each pet is created by defining a new `.yml` file in the `PetsPlugin/pets` directory
- * All sub-folders in this directory will be parsed as well
+  * All sub-folders in this directory will be parsed as well
 
 # Levels
 * Each pet has its own leveling system. This can be duplicated across all pets, or differ between them. It is up to you!
 * You can specify the min/max level of the pet
- * Making the min/max the same will not allow the pet to level up
+  * Making the min/max the same will not allow the pet to level up
 * The `amounts` section requires you to define `maxLevel - minLevel` values. These determine how much xp each level takes to complete
- * If you do not specify enough levels, a warning will print in the console
+  * If you do not specify enough levels, a warning will print in the console
 
 # Boosts
 There are 5 types of boosts available. A pet can have an unlimited number of boosts attached to it
@@ -25,4 +25,4 @@ Each pet has its own reward system. This allows an equipped pet to run commands 
 * The `rewardChance` field is the chance to give out a reward when requirements are met. This value must be between 0 and 1 [0,1]
 * `MINE` Give a reward when a block is broken directly by a player in a mine (PrisonMines - My public mines plugin)
 * `KILL` Give a reward when a mob is killed by a player
- * When giving a reward, the plugin will send any `messages` before sending the `commands`
+  * When giving a reward, the plugin will send any `messages` before sending the `commands`
