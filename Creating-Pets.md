@@ -26,3 +26,19 @@ Each pet has its own reward system. This allows an equipped pet to run commands 
 * `MINE` Give a reward when a block is broken directly by a player in a mine (PrisonMines - My public mines plugin)
 * `KILL` Give a reward when a mob is killed by a player
   * When giving a reward, the plugin will send any `messages` before sending the `commands`
+
+# Pet Item
+This is the item that players will receive in-game when interacting with this pet
+- This section parses special placeholders. These are only usable in the lore of the item except for `{lvl}`
+  - `{lvl}` The current level
+  - `{next_lvl_xp}` The total experience needed to reach the next level
+  - `{xp}` How much experience the pet has gathered since reaching this level
+  - `{xp_remaining}` The amount of experience still needed to reach the next level
+  - `{percent}` The percent of the way to the next level (2 decimal places max)
+  - `{boost_x}` Gets the boost amount for boost ID `x` at the pet's current level
+
+# Menu Item
+Each pet has a special section, which is used when the pet is displayed in a menu (this is different from the pet item players can obtain).
+- This section parses special placeholders. These are only usable in the lore of the item
+  - `{max_level}` The max level of the pet
+  - `{boost_x_y}` Gets the boost amount for boost ID `x` at level `y`
